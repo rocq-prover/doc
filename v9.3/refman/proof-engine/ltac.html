@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ltac &mdash; The Rocq Prover 9.3.0 documentation</title>
+  <title>Ltac &mdash; The Rocq Prover 9.3.1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
       <link rel="stylesheet" type="text/css" href="../_static/ansi.css?v=df714dbc" />
@@ -18,7 +18,7 @@
   
       <script src="../_static/jquery.js?v=5d32c60e"></script>
       <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../_static/documentation_options.js?v=996c0ae7"></script>
+      <script src="../_static/documentation_options.js?v=3d148efe"></script>
       <script src="../_static/doctools.js?v=9bcbadda"></script>
       <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
       <script src="../_static/notations.js?v=7e0edea7"></script>
@@ -4454,40 +4454,38 @@ printed without entries faster than the cutoff (in seconds).</p>
 </span></dt><dd><span>No more goals.
 </span></dd>
 <dt><span></span><span class="rocqdoc-keyword">Show</span><span> </span><span class="rocqdoc-keyword">Ltac</span><span> </span><span class="rocqdoc-var">Profile</span><span>.</span><span>
-</span></dt><dd><span>total time:      0.944s
+</span></dt><dd><span>total time:      0.998s
 
  tactic                                      local  total   calls       max
 ───────────────────────────────────────────┴──────┴──────┴───────┴─────────┘
-─tac --------------------------------------   0.1% 100.0%       1    0.944s
-─&lt;Corelib.Init.Tauto.with_uniform_flags&gt; --   0.0%  97.5%      26    0.075s
-─&lt;Corelib.Init.Tauto.tauto_gen&gt; -----------   0.0%  97.5%      26    0.075s
-─&lt;Corelib.Init.Tauto.tauto_intuitionistic&gt;    0.1%  97.4%      26    0.075s
-─t_tauto_intuit ---------------------------   0.1%  97.3%      26    0.075s
-─&lt;Corelib.Init.Tauto.simplif&gt; -------------  63.6%  94.0%      26    0.074s
-─&lt;Corelib.Init.Tauto.is_conj&gt; -------------  23.8%  23.8%   28756    0.015s
-─elim id ----------------------------------   3.3%   3.3%     650    0.000s
-─&lt;Corelib.Init.Tauto.axioms&gt; --------------   2.2%   3.3%       0    0.001s
-─lia --------------------------------------   0.2%   2.2%      28    0.008s
+─tac --------------------------------------   0.1% 100.0%       1    0.998s
+─&lt;Corelib.Init.Tauto.with_uniform_flags&gt; --   0.0%  97.8%      26    0.090s
+─&lt;Corelib.Init.Tauto.tauto_gen&gt; -----------   0.0%  97.7%      26    0.090s
+─&lt;Corelib.Init.Tauto.tauto_intuitionistic&gt;    0.0%  97.7%      26    0.090s
+─t_tauto_intuit ---------------------------   0.1%  97.6%      26    0.090s
+─&lt;Corelib.Init.Tauto.simplif&gt; -------------  66.5%  94.4%      26    0.089s
+─&lt;Corelib.Init.Tauto.is_conj&gt; -------------  21.4%  21.4%   28756    0.000s
+─elim id ----------------------------------   3.2%   3.2%     650    0.000s
+─&lt;Corelib.Init.Tauto.axioms&gt; --------------   2.1%   3.2%       0    0.001s
 
- tactic                                        local  total   calls       max
-─────────────────────────────────────────────┴──────┴──────┴───────┴─────────┘
-─tac ----------------------------------------   0.1% 100.0%       1    0.944s
- ├─&lt;Corelib.Init.Tauto.with_uniform_flags&gt; --   0.0%  97.5%      26    0.075s
- │└&lt;Corelib.Init.Tauto.tauto_gen&gt; -----------   0.0%  97.5%      26    0.075s
- │└&lt;Corelib.Init.Tauto.tauto_intuitionistic&gt;    0.1%  97.4%      26    0.075s
- │└t_tauto_intuit ---------------------------   0.1%  97.3%      26    0.075s
- │ ├─&lt;Corelib.Init.Tauto.simplif&gt; -----------  63.6%  94.0%      26    0.074s
- │ │ ├─&lt;Corelib.Init.Tauto.is_conj&gt; ---------  23.8%  23.8%   28756    0.015s
- │ │ └─elim id ------------------------------   3.3%   3.3%     650    0.000s
- │ └─&lt;Corelib.Init.Tauto.axioms&gt; ------------   2.2%   3.3%       0    0.001s
- └─lia --------------------------------------   0.2%   2.2%      28    0.008s
+ tactic                                      local  total   calls       max
+───────────────────────────────────────────┴──────┴──────┴───────┴─────────┘
+─tac --------------------------------------   0.1% 100.0%       1    0.998s
+└&lt;Corelib.Init.Tauto.with_uniform_flags&gt; --   0.0%  97.8%      26    0.090s
+└&lt;Corelib.Init.Tauto.tauto_gen&gt; -----------   0.0%  97.7%      26    0.090s
+└&lt;Corelib.Init.Tauto.tauto_intuitionistic&gt;    0.0%  97.7%      26    0.090s
+└t_tauto_intuit ---------------------------   0.1%  97.6%      26    0.090s
+ ├─&lt;Corelib.Init.Tauto.simplif&gt; -----------  66.5%  94.4%      26    0.089s
+ │ ├─&lt;Corelib.Init.Tauto.is_conj&gt; ---------  21.4%  21.4%   28756    0.000s
+ │ └─elim id ------------------------------   3.2%   3.2%     650    0.000s
+ └─&lt;Corelib.Init.Tauto.axioms&gt; ------------   2.1%   3.2%       0    0.001s
 </span></dd>
 <dt><span></span><span class="rocqdoc-keyword">Show</span><span> </span><span class="rocqdoc-keyword">Ltac</span><span> </span><span class="rocqdoc-var">Profile</span><span> &quot;lia&quot;.</span><span>
-</span></dt><dd><span>total time:      0.944s
+</span></dt><dd><span>total time:      0.998s
 
  tactic  local  total   calls       max
 ───────┴──────┴──────┴───────┴─────────┘
-─lia --   0.2%   2.2%      28    0.008s
+
 
  tactic  local  total   calls       max
 ───────┴──────┴──────┴───────┴─────────┘
@@ -4597,7 +4595,7 @@ some background.</p>
   <div class="rst-versions" data-toggle="rst-versions" role="note" aria-label="versions">
     <span class="rst-current-version" data-toggle="rst-current-version">
       <span class="fa fa-book"> Other versions</span>
-      v: 9.3.0
+      v: 9.3.1
       <span class="fa fa-caret-down"></span>
     </span>
     <div class="rst-other-versions">
@@ -4662,7 +4660,7 @@ some background.</p>
       <dl>
         <dt>Downloads</dt>
         
-          <dd><a href="https://github.com/rocq-prover/rocq/releases/download/V9.3.0/rocq-9.3.0-reference-manual.pdf">PDF</a></dd>
+          <dd><a href="https://github.com/rocq-prover/rocq/releases/download/V9.3.1/rocq-9.3.1-reference-manual.pdf">PDF</a></dd>
         
       </dl>
     </div>
