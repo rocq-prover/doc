@@ -267,7 +267,7 @@
 </div>
 
 <div class="doc">
-<a id="lab654"></a><h1 class="section">DecimalR</h1>
+<a id="lab347"></a><h1 class="section">DecimalR</h1>
 
 
 <div class="paragraph"> </div>
@@ -278,8 +278,8 @@
 <div class="code">
 
 <br/>
+<span class="id" title="keyword">From</span> <span class="id" title="var">Stdlib</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Import</span> <a class="idref" href="Stdlib.BinNums.RatDef.html#"><span class="id" title="library">RatDef</span></a> <a class="idref" href="Stdlib.Arith.PeanoNat.html#"><span class="id" title="library">PeanoNat</span></a>.<br/>
 <span class="id" title="keyword">From</span> <span class="id" title="var">Stdlib</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Import</span> <a class="idref" href="Stdlib.Init.Decimal.html#"><span class="id" title="library">Decimal</span></a> <a class="idref" href="Stdlib.Numbers.DecimalFacts.html#"><span class="id" title="library">DecimalFacts</span></a> <a class="idref" href="Stdlib.Numbers.DecimalPos.html#"><span class="id" title="library">DecimalPos</span></a> <a class="idref" href="Stdlib.Numbers.DecimalZ.html#"><span class="id" title="library">DecimalZ</span></a> <a class="idref" href="Stdlib.Numbers.DecimalQ.html#"><span class="id" title="library">DecimalQ</span></a> <a class="idref" href="Stdlib.Reals.Rdefinitions.html#"><span class="id" title="library">Rdefinitions</span></a>.<br/>
-<span class="id" title="keyword">From</span> <span class="id" title="var">Stdlib</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Import</span> <a class="idref" href="Stdlib.Arith.PeanoNat.html#"><span class="id" title="library">PeanoNat</span></a>.<br/>
 
 <br/>
 <span class="id" title="keyword">Lemma</span> <a id="of_IQmake_to_decimal" class="idref" href="#of_IQmake_to_decimal"><span class="id" title="lemma">of_IQmake_to_decimal</span></a> <a id="num:1" class="idref" href="#num:1"><span class="id" title="binder">num</span></a> <a id="den:2" class="idref" href="#den:2"><span class="id" title="binder">den</span></a> :<br/>
@@ -287,7 +287,7 @@
 &nbsp;&nbsp;| <a class="idref" href="../corelib/Corelib.Init.Datatypes.html#None"><span class="id" title="constructor">None</span></a> =&gt; <a class="idref" href="../corelib/Corelib.Init.Logic.html#True"><span class="id" title="inductive">True</span></a><br/>
 &nbsp;&nbsp;| <a class="idref" href="../corelib/Corelib.Init.Datatypes.html#Some"><span class="id" title="constructor">Some</span></a> (<a class="idref" href="../corelib/Corelib.Init.Decimal.html#DecimalExp"><span class="id" title="constructor">DecimalExp</span></a> <span class="id" title="var">_</span> <span class="id" title="var">_</span> <span class="id" title="var">_</span>) =&gt; <a class="idref" href="../corelib/Corelib.Init.Logic.html#False"><span class="id" title="inductive">False</span></a><br/>
 &nbsp;&nbsp;| <a class="idref" href="../corelib/Corelib.Init.Datatypes.html#Some"><span class="id" title="constructor">Some</span></a> (<a class="idref" href="../corelib/Corelib.Init.Decimal.html#Decimal"><span class="id" title="constructor">Decimal</span></a> <span class="id" title="var">i</span> <span class="id" title="var">f</span>) =&gt;<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.Reals.Rdefinitions.html#of_decimal"><span class="id" title="definition">of_decimal</span></a> (<a class="idref" href="../corelib/Corelib.Init.Decimal.html#Decimal"><span class="id" title="constructor">Decimal</span></a> <span class="id" title="var">i</span> <span class="id" title="var">f</span>) <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <a class="idref" href="Stdlib.Reals.Rdefinitions.html#IRQ"><span class="id" title="constructor">IRQ</span></a> (<a class="idref" href="Stdlib.QArith.QArith_base.html#Qmake"><span class="id" title="constructor">QArith_base.Qmake</span></a> <a class="idref" href="Stdlib.Numbers.DecimalR.html#num:1"><span class="id" title="variable">num</span></a> <a class="idref" href="Stdlib.Numbers.DecimalR.html#den:2"><span class="id" title="variable">den</span></a>)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.Reals.Rdefinitions.html#of_decimal"><span class="id" title="definition">of_decimal</span></a> (<a class="idref" href="../corelib/Corelib.Init.Decimal.html#Decimal"><span class="id" title="constructor">Decimal</span></a> <span class="id" title="var">i</span> <span class="id" title="var">f</span>) <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <a class="idref" href="Stdlib.Reals.Rdefinitions.html#IRQ"><span class="id" title="constructor">IRQ</span></a> (<span class="id" title="constructor">Qmake</span> <a class="idref" href="Stdlib.Numbers.DecimalR.html#num:1"><span class="id" title="variable">num</span></a> <a class="idref" href="Stdlib.Numbers.DecimalR.html#den:2"><span class="id" title="variable">den</span></a>)<br/>
 &nbsp;&nbsp;<span class="id" title="keyword">end</span>.<br/>
 
 <br/>

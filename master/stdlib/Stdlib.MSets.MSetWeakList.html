@@ -267,7 +267,7 @@
 </div>
 
 <div class="doc">
-<a id="lab164"></a><h1 class="section">Finite sets library</h1>
+<a id="lab278"></a><h1 class="section">Finite sets library</h1>
 
 <div class="paragraph"> </div>
 
@@ -287,7 +287,7 @@
 </div>
 
 <div class="doc">
-<a id="lab165"></a><h1 class="section">Functions over lists</h1>
+<a id="lab279"></a><h1 class="section">Functions over lists</h1>
 
 
 <div class="paragraph"> </div>
@@ -297,7 +297,7 @@
    And the functions returning sets are proved to preserve this invariant. 
 <div class="paragraph"> </div>
 
-<a id="lab166"></a><h2 class="section">The set operations.</h2>
+<a id="lab280"></a><h2 class="section">The set operations.</h2>
 
 </div>
 <div class="code">
@@ -344,7 +344,7 @@
 
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Definition</span> <a id="Ops.fold" class="idref" href="#Ops.fold"><span class="id" title="definition">fold</span></a> (<a id="B:15" class="idref" href="#B:15"><span class="id" title="binder">B</span></a> : <span class="id" title="keyword">Type</span>) (<a id="f:16" class="idref" href="#f:16"><span class="id" title="binder">f</span></a> : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.elt"><span class="id" title="definition">elt</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#B:15"><span class="id" title="variable">B</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#B:15"><span class="id" title="variable">B</span></a>) : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.t"><span class="id" title="definition">t</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#B:15"><span class="id" title="variable">B</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#B:15"><span class="id" title="variable">B</span></a> :=<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.Lists.List.html#fold_left"><span class="id" title="definition">fold_left</span></a> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:16"><span class="id" title="variable">f</span></a>).<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="id" title="definition">fold_left</span> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:16"><span class="id" title="variable">f</span></a>).<br/>
 
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Definition</span> <a id="Ops.union" class="idref" href="#Ops.union"><span class="id" title="definition">union</span></a> (<a id="s:17" class="idref" href="#s:17"><span class="id" title="binder">s</span></a> : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.t"><span class="id" title="definition">t</span></a>) : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.t"><span class="id" title="definition">t</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.t"><span class="id" title="definition">t</span></a> := <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.fold"><span class="id" title="definition">fold</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#Ops.add"><span class="id" title="definition">add</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:17"><span class="id" title="variable">s</span></a>.<br/>
@@ -412,7 +412,7 @@
 </div>
 
 <div class="doc">
-<a id="lab167"></a><h2 class="section">Proofs of set operation specifications.</h2>
+<a id="lab281"></a><h2 class="section">Proofs of set operation specifications.</h2>
 
 </div>
 <div class="code">
@@ -526,7 +526,7 @@
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Lemma</span> <a id="MakeRaw.fold_spec" class="idref" href="#MakeRaw.fold_spec"><span class="id" title="lemma">fold_spec</span></a> :<br/>
 &nbsp;&nbsp;&nbsp;<span class="id" title="keyword">forall</span> (<a id="s:99" class="idref" href="#s:99"><span class="id" title="binder">s</span></a> : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.t"><span class="id" title="definition">t</span></a>) (<a id="A:100" class="idref" href="#A:100"><span class="id" title="binder">A</span></a> : <span class="id" title="keyword">Type</span>) (<a id="i:101" class="idref" href="#i:101"><span class="id" title="binder">i</span></a> : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#A:100"><span class="id" title="variable">A</span></a>) (<a id="f:102" class="idref" href="#f:102"><span class="id" title="binder">f</span></a> : <a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.elt"><span class="id" title="definition">elt</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#A:100"><span class="id" title="variable">A</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#A:100"><span class="id" title="variable">A</span></a>),<br/>
-&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.fold"><span class="id" title="definition">fold</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:102"><span class="id" title="variable">f</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:99"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#i:101"><span class="id" title="variable">i</span></a> <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <a class="idref" href="Stdlib.Lists.List.html#fold_left"><span class="id" title="definition">fold_left</span></a> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:102"><span class="id" title="variable">f</span></a>) (<a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.elements"><span class="id" title="definition">elements</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:99"><span class="id" title="variable">s</span></a>) <a class="idref" href="Stdlib.MSets.MSetWeakList.html#i:101"><span class="id" title="variable">i</span></a>.<br/>
+&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.fold"><span class="id" title="definition">fold</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:102"><span class="id" title="variable">f</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:99"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#i:101"><span class="id" title="variable">i</span></a> <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <span class="id" title="definition">fold_left</span> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#f:102"><span class="id" title="variable">f</span></a>) (<a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.elements"><span class="id" title="definition">elements</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:99"><span class="id" title="variable">s</span></a>) <a class="idref" href="Stdlib.MSets.MSetWeakList.html#i:101"><span class="id" title="variable">i</span></a>.<br/>
 
 <br/>
 &nbsp;&nbsp;#[<span class="id" title="var">global</span>] <span class="id" title="keyword">Instance</span> <a id="MakeRaw.union_ok" class="idref" href="#MakeRaw.union_ok"><span class="id" title="instance">union_ok</span></a> : <span class="id" title="keyword">forall</span> <a id="s:103" class="idref" href="#s:103"><span class="id" title="binder">s</span></a> <a id="s':104" class="idref" href="#s':104"><span class="id" title="binder">s'</span></a> `(<a id="H:105" class="idref" href="#H:105"><span class="id" title="binder">Ok</span></a> <a id="H:105" class="idref" href="#H:105"><span class="id" title="binder">s</span></a>, <a id="H0:106" class="idref" href="#H0:106"><span class="id" title="binder">Ok</span></a> <a id="H0:106" class="idref" href="#H0:106"><span class="id" title="binder">s'</span></a>), <a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.Ok"><span class="id" title="class">Ok</span></a> (<a class="idref" href="Stdlib.MSets.MSetWeakList.html#MakeRaw.union"><span class="id" title="definition">union</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s:103"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetWeakList.html#s':104"><span class="id" title="variable">s'</span></a>).<br/>
@@ -642,7 +642,7 @@
 </div>
 
 <div class="doc">
-<a id="lab168"></a><h1 class="section">Encapsulation</h1>
+<a id="lab282"></a><h1 class="section">Encapsulation</h1>
 
 
 <div class="paragraph"> </div>

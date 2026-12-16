@@ -266,6 +266,7 @@
 <br/>
 <span class="id" title="keyword">From</span> <span class="id" title="var">Stdlib</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Import</span> <a class="idref" href="Stdlib.ZArith.BinInt.html#"><span class="id" title="library">BinInt</span></a>.<br/>
 <span class="id" title="keyword">From</span> <span class="id" title="var">Stdlib.micromega</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Import</span> <a class="idref" href="Stdlib.micromega.Tauto.html#"><span class="id" title="library">Tauto</span></a> <a class="idref" href="Stdlib.micromega.VarMap.html#"><span class="id" title="library">VarMap</span></a> <a class="idref" href="Stdlib.micromega.ZMicromega.html#"><span class="id" title="library">ZMicromega</span></a> <a class="idref" href="Stdlib.micromega.Zify.html#"><span class="id" title="library">Zify</span></a>.<br/>
+<span class="id" title="keyword">From</span> <span class="id" title="var">micromega_plugin</span> <span class="id" title="keyword">Require</span> <span class="id" title="keyword">Export</span> <span class="id" title="library">tactics</span>.<br/>
 
 <br/>
 <span class="id" title="keyword">Ltac</span> <span class="id" title="var">zchecker</span> :=<br/>
@@ -278,10 +279,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(@<a class="idref" href="Stdlib.micromega.VarMap.html#find"><span class="id" title="definition">find</span></a> <a class="idref" href="../corelib/Corelib.Numbers.BinNums.html#Z"><span class="id" title="inductive">Z</span></a> <a class="idref" href="../corelib/Corelib.Numbers.BinNums.html#Z0"><span class="id" title="constructor">Z0</span></a> <span class="id" title="var">__varmap</span>)).<br/>
 
 <br/>
-<span class="id" title="keyword">Ltac</span> <span class="id" title="var">lia</span> := <span class="id" title="var">Zify.zify</span>; <span class="id" title="var">xlia</span> <span class="id" title="var">zchecker</span>.<br/>
+<span class="id" title="keyword">Ltac</span> <span class="id" title="var">lia</span> := <span class="id" title="var">Zify.zify</span>; <span class="id" title="var">mp_lia</span> <span class="id" title="var">zchecker</span>.<br/>
 
 <br/>
-<span class="id" title="keyword">Ltac</span> <span class="id" title="var">nia</span> := <span class="id" title="var">Zify.zify</span>; <span class="id" title="var">xnia</span> <span class="id" title="var">zchecker</span>.<br/>
+<span class="id" title="keyword">Ltac</span> <span class="id" title="var">nia</span> := <span class="id" title="var">Zify.zify</span>; <span class="id" title="var">mp_nia</span> <span class="id" title="var">zchecker</span>.<br/>
 </div>
 
           <!-- ************************

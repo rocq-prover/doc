@@ -267,7 +267,7 @@
 </div>
 
 <div class="doc">
-<a id="lab159"></a><h1 class="section">Finite sets library</h1>
+<a id="lab130"></a><h1 class="section">Finite sets library</h1>
 
 <div class="paragraph"> </div>
 
@@ -284,7 +284,7 @@
 </div>
 
 <div class="doc">
-<a id="lab160"></a><h1 class="section">Functions over lists</h1>
+<a id="lab131"></a><h1 class="section">Functions over lists</h1>
 
 
 <div class="paragraph"> </div>
@@ -312,7 +312,7 @@
 </div>
 
 <div class="doc">
-<a id="lab161"></a><h2 class="section">The set operations.</h2>
+<a id="lab132"></a><h2 class="section">The set operations.</h2>
 
 </div>
 <div class="code">
@@ -435,7 +435,7 @@
 
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Definition</span> <a id="Ops.fold" class="idref" href="#Ops.fold"><span class="id" title="definition">fold</span></a> (<a id="B:44" class="idref" href="#B:44"><span class="id" title="binder">B</span></a> : <span class="id" title="keyword">Type</span>) (<a id="f:45" class="idref" href="#f:45"><span class="id" title="binder">f</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#Ops.elt"><span class="id" title="definition">elt</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#B:44"><span class="id" title="variable">B</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#B:44"><span class="id" title="variable">B</span></a>) (<a id="s:46" class="idref" href="#s:46"><span class="id" title="binder">s</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#Ops.t"><span class="id" title="definition">t</span></a>) (<a id="i:47" class="idref" href="#i:47"><span class="id" title="binder">i</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#B:44"><span class="id" title="variable">B</span></a>) : <a class="idref" href="Stdlib.MSets.MSetList.html#B:44"><span class="id" title="variable">B</span></a> :=<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.Lists.List.html#fold_left"><span class="id" title="definition">fold_left</span></a> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:45"><span class="id" title="variable">f</span></a>) <a class="idref" href="Stdlib.MSets.MSetList.html#s:46"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#i:47"><span class="id" title="variable">i</span></a>.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="id" title="definition">fold_left</span> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:45"><span class="id" title="variable">f</span></a>) <a class="idref" href="Stdlib.MSets.MSetList.html#s:46"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#i:47"><span class="id" title="variable">i</span></a>.<br/>
 
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Fixpoint</span> <a id="Ops.filter" class="idref" href="#Ops.filter"><span class="id" title="definition">filter</span></a> (<a id="f:48" class="idref" href="#f:48"><span class="id" title="binder">f</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#Ops.elt"><span class="id" title="definition">elt</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="../corelib/Corelib.Init.Datatypes.html#bool"><span class="id" title="inductive">bool</span></a>) (<a id="s:49" class="idref" href="#s:49"><span class="id" title="binder">s</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#Ops.t"><span class="id" title="definition">t</span></a>) : <a class="idref" href="Stdlib.MSets.MSetList.html#Ops.t"><span class="id" title="definition">t</span></a> :=<br/>
@@ -520,7 +520,7 @@
 </div>
 
 <div class="doc">
-<a id="lab162"></a><h2 class="section">Proofs of set operation specifications.</h2>
+<a id="lab133"></a><h2 class="section">Proofs of set operation specifications.</h2>
 
 </div>
 <div class="code">
@@ -761,7 +761,7 @@
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Lemma</span> <a id="MakeRaw.fold_spec" class="idref" href="#MakeRaw.fold_spec"><span class="id" title="lemma">fold_spec</span></a> :<br/>
 &nbsp;&nbsp;&nbsp;<span class="id" title="keyword">forall</span> (<a id="s:214" class="idref" href="#s:214"><span class="id" title="binder">s</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.t"><span class="id" title="definition">t</span></a>) (<a id="A:215" class="idref" href="#A:215"><span class="id" title="binder">A</span></a> : <span class="id" title="keyword">Type</span>) (<a id="i:216" class="idref" href="#i:216"><span class="id" title="binder">i</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#A:215"><span class="id" title="variable">A</span></a>) (<a id="f:217" class="idref" href="#f:217"><span class="id" title="binder">f</span></a> : <a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.elt"><span class="id" title="definition">elt</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#A:215"><span class="id" title="variable">A</span></a> <a class="idref" href="../corelib/Corelib.Init.Notations.html#::type_scope:x_'-&gt;'_x"><span class="id" title="notation">-&gt;</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#A:215"><span class="id" title="variable">A</span></a>),<br/>
-&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.fold"><span class="id" title="definition">fold</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:217"><span class="id" title="variable">f</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#s:214"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#i:216"><span class="id" title="variable">i</span></a> <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <a class="idref" href="Stdlib.Lists.List.html#fold_left"><span class="id" title="definition">fold_left</span></a> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:217"><span class="id" title="variable">f</span></a>) (<a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.elements"><span class="id" title="definition">elements</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#s:214"><span class="id" title="variable">s</span></a>) <a class="idref" href="Stdlib.MSets.MSetList.html#i:216"><span class="id" title="variable">i</span></a>.<br/>
+&nbsp;&nbsp;&nbsp;<a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.fold"><span class="id" title="definition">fold</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:217"><span class="id" title="variable">f</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#s:214"><span class="id" title="variable">s</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#i:216"><span class="id" title="variable">i</span></a> <a class="idref" href="../corelib/Corelib.Init.Logic.html#6cd0f7b28b6092304087c7049437bb1a"><span class="id" title="notation">=</span></a> <span class="id" title="definition">fold_left</span> (<a class="idref" href="../corelib/Corelib.Program.Basics.html#flip"><span class="id" title="definition">flip</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#f:217"><span class="id" title="variable">f</span></a>) (<a class="idref" href="Stdlib.MSets.MSetList.html#MakeRaw.elements"><span class="id" title="definition">elements</span></a> <a class="idref" href="Stdlib.MSets.MSetList.html#s:214"><span class="id" title="variable">s</span></a>) <a class="idref" href="Stdlib.MSets.MSetList.html#i:216"><span class="id" title="variable">i</span></a>.<br/>
 
 <br/>
 &nbsp;&nbsp;<span class="id" title="keyword">Lemma</span> <a id="MakeRaw.cardinal_spec" class="idref" href="#MakeRaw.cardinal_spec"><span class="id" title="lemma">cardinal_spec</span></a> :<br/>
@@ -858,7 +858,7 @@
 </div>
 
 <div class="doc">
-<a id="lab163"></a><h1 class="section">Encapsulation</h1>
+<a id="lab134"></a><h1 class="section">Encapsulation</h1>
 
 
 <div class="paragraph"> </div>

@@ -1845,8 +1845,7 @@ prints the list of types that supported by <a class="reference internal" href="#
 </span></dt><dd class="rocqtop-hidden"><span>[Loading ML file rocq-runtime.plugins.ring ... done]
 [Loading ML file rocq-runtime.plugins.nsatz_core ... done]
 [Loading ML file rocq-runtime.plugins.nsatz ... done]
-[Loading ML file rocq-runtime.plugins.micromega_core ... done]
-[Loading ML file rocq-runtime.plugins.micromega ... done]
+[Loading ML file rocq-micromega-plugin.plugin ... done]
 
 </span></dd>
 <dt><span></span><span>
@@ -1895,7 +1894,7 @@ This is done thanks to the <a class="reference internal" href="#term-cone-expres
     IMPL
       (A isProp
          {|
-           Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+           Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
            Fop := OpLe;
            Frhs := PEc 4
          |} tt)
@@ -1903,14 +1902,15 @@ This is done thanks to the <a class="reference internal" href="#term-cone-expres
       (IMPL
          (A isProp
             {|
-              Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+              Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
               Fop := OpLe;
               Frhs := PEc 4
             |} tt)
          None
          (A isProp
-            {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-            tt))
+            {|
+              Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+            |} tt))
     </span><span class="ansi-bold">in</span><span>
   QTautoChecker_sound __ff __wit (eq_refl &lt;: QTautoChecker __ff __wit</span><span> =</span><span> true)
     (</span><span class="ansi-fg-light-magenta">VarMap</span><span>.</span><span class="ansi-fg-light-green">find</span><span> 0 __varmap)
@@ -1944,15 +1944,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
 <dt><span></span><span class="rocqdoc-keyword">Proof</span><span>.</span><span>
 </span></dt><dt><span></span><span class="rocqdoc-tactic">pose</span><span> (</span><span class="rocqdoc-var">ff</span><span> := </span><span class="rocqdoc-var">IMPL</span><span>
   (</span><span class="rocqdoc-var">A</span><span> </span><span class="rocqdoc-var">isProp</span><span>
-     {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (</span><span class="rocqdoc-var">PEX</span><span> 1) (</span><span class="rocqdoc-var">PEmul</span><span> (</span><span class="rocqdoc-var">PEc</span><span> 2) (</span><span class="rocqdoc-var">PEX</span><span> 2));</span><span>
+     {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 1) (</span><span class="rocqdoc-var">PEmul</span><span> (</span><span class="rocqdoc-var">PEc</span><span> 2) (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 2));</span><span>
         </span><span class="rocqdoc-var">Fop</span><span> := </span><span class="rocqdoc-var">OpLe</span><span>; </span><span class="rocqdoc-var">Frhs</span><span> := </span><span class="rocqdoc-var">PEc</span><span> 4 |} </span><span class="rocqdoc-var">tt</span><span>) </span><span class="rocqdoc-var">None</span><span>
   (</span><span class="rocqdoc-var">IMPL</span><span>
      (</span><span class="rocqdoc-var">A</span><span> </span><span class="rocqdoc-var">isProp</span><span>
-        {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (</span><span class="rocqdoc-var">PEmul</span><span> (</span><span class="rocqdoc-var">PEc</span><span> 2) (</span><span class="rocqdoc-var">PEX</span><span> 1)) (</span><span class="rocqdoc-var">PEX</span><span> 2);</span><span>
+        {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (</span><span class="rocqdoc-var">PEmul</span><span> (</span><span class="rocqdoc-var">PEc</span><span> 2) (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 1)) (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 2);</span><span>
            </span><span class="rocqdoc-var">Fop</span><span> := </span><span class="rocqdoc-var">OpLe</span><span>; </span><span class="rocqdoc-var">Frhs</span><span> := </span><span class="rocqdoc-var">PEc</span><span> 4 |}</span><span>
         </span><span class="rocqdoc-var">tt</span><span>) </span><span class="rocqdoc-var">None</span><span>
      (</span><span class="rocqdoc-var">A</span><span> </span><span class="rocqdoc-var">isProp</span><span>
-        {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (</span><span class="rocqdoc-var">PEX</span><span> 1) (</span><span class="rocqdoc-var">PEX</span><span> 2);</span><span>
+        {| </span><span class="rocqdoc-var">Flhs</span><span> := </span><span class="rocqdoc-var">PEadd</span><span> (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 1) (&#64;</span><span class="rocqdoc-var">PEX</span><span> </span><span class="rocqdoc-var">_</span><span> 2);</span><span>
            </span><span class="rocqdoc-var">Fop</span><span> := </span><span class="rocqdoc-var">OpLt</span><span>; </span><span class="rocqdoc-var">Frhs</span><span> := </span><span class="rocqdoc-var">PEc</span><span> 3 |} </span><span class="rocqdoc-var">tt</span><span>))</span><span>
   : </span><span class="rocqdoc-var">BFormula</span><span> (</span><span class="rocqdoc-var">Formula</span><span> </span><span class="rocqdoc-var">Q</span><span>) </span><span class="rocqdoc-var">isProp</span><span>).</span><span>
 </span></dt><dd class="rocqtop-hidden"><span>1 goal
@@ -1962,7 +1962,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -1970,14 +1970,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
@@ -1994,7 +1995,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -2002,14 +2003,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
@@ -2017,7 +2019,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
   ============================
   x</span><span> +</span><span> 2</span><span> *</span><span> y</span><span> &lt;=</span><span> 4</span><span> -&gt;</span><span> 2</span><span> *</span><span> x</span><span> +</span><span> y</span><span> &lt;=</span><span> 4</span><span> -&gt;</span><span> x</span><span> +</span><span> y</span><span> &lt;</span><span> 3
 </span></dd>
-<dt><span></span><span class="rocqdoc-keyword">let</span><span> </span><span class="rocqdoc-var">ff'</span><span> := </span><span class="rocqdoc-tactic">eval</span><span> </span><span class="rocqdoc-tactic">unfold</span><span> </span><span class="rocqdoc-var">ff</span><span> </span><span class="rocqdoc-tactic">in</span><span> </span><span class="rocqdoc-var">ff</span><span> </span><span class="rocqdoc-tactic">in</span><span> </span><span class="rocqdoc-var">wlra_Q</span><span> </span><span class="rocqdoc-var">wit</span><span> </span><span class="rocqdoc-var">ff'</span><span>.</span><span>
+<dt><span></span><span class="rocqdoc-keyword">let</span><span> </span><span class="rocqdoc-var">ff'</span><span> := </span><span class="rocqdoc-tactic">eval</span><span> </span><span class="rocqdoc-tactic">unfold</span><span> </span><span class="rocqdoc-var">ff</span><span> </span><span class="rocqdoc-tactic">in</span><span> </span><span class="rocqdoc-var">ff</span><span> </span><span class="rocqdoc-tactic">in</span><span> </span><span class="rocqdoc-var">mp_wlra_Q</span><span> </span><span class="rocqdoc-var">wit</span><span> </span><span class="rocqdoc-var">ff'</span><span>.</span><span>
 </span></dt><dd><span>1 goal
   
   x, y : Q
@@ -2025,7 +2027,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -2033,14 +2035,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
@@ -2061,7 +2064,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -2069,14 +2072,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
@@ -2097,7 +2101,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -2105,14 +2109,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
@@ -2135,7 +2140,7 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
     (IMPL
        (A isProp
           {|
-            Flhs := PEadd (PEX 1) (PEmul (PEc 2) (PEX 2));
+            Flhs := PEadd (PEX Q 1) (PEmul (PEc 2) (PEX Q 2));
             Fop := OpLe;
             Frhs := PEc 4
           |} tt)
@@ -2143,14 +2148,15 @@ resulting <a class="reference internal" href="#term-cone-expression"><span class
        (IMPL
           (A isProp
              {|
-               Flhs := PEadd (PEmul (PEc 2) (PEX 1)) (PEX 2);
+               Flhs := PEadd (PEmul (PEc 2) (PEX Q 1)) (PEX Q 2);
                Fop := OpLe;
                Frhs := PEc 4
              |} tt)
           None
           (A isProp
-             {| Flhs := PEadd (PEX 1) (PEX 2); Fop := OpLt; Frhs := PEc 3 |}
-             tt))
+             {|
+               Flhs := PEadd (PEX Q 1) (PEX Q 2); Fop := OpLt; Frhs := PEc 3
+             |} tt))
      :
      BFormula (Formula Q) isProp)
     : BFormula (Formula Q) isProp
